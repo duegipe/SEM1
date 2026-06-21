@@ -11,6 +11,7 @@ namespace SEM1
         static void Main(string[] args)
         {
             Console.WriteLine(" \"Hola, mundo!\"");
+            Console.WriteLine("hola gente del peru profundo");
         }
     }
 }
