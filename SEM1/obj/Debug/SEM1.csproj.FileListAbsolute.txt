@@ -1,0 +1,7 @@
+C:\Users\goldm\Desktop\LAB1\SEM1\bin\Debug\SEM1.exe.config
+C:\Users\goldm\Desktop\LAB1\SEM1\bin\Debug\SEM1.exe
+C:\Users\goldm\Desktop\LAB1\SEM1\bin\Debug\SEM1.pdb
+C:\Users\goldm\Desktop\LAB1\SEM1\obj\Debug\SEM1.csproj.AssemblyReference.cache
+C:\Users\goldm\Desktop\LAB1\SEM1\obj\Debug\SEM1.csproj.CoreCompileInputs.cache
+C:\Users\goldm\Desktop\LAB1\SEM1\obj\Debug\SEM1.exe
+C:\Users\goldm\Desktop\LAB1\SEM1\obj\Debug\SEM1.pdb
